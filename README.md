@@ -17,15 +17,16 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 ![imAGE](2.png)
 
 
-
-## Experiment:
-
-
  
 ## Program
-![image](https://github.com/ramjan1729/Single-server-infinite-capacity---Markov-Model/assets/103921593/5f1fd58d-5929-4c51-89ea-4cef009e5bad)
+
+<img width="846" height="647" alt="image" src="https://github.com/user-attachments/assets/2ebc76e0-dabc-403a-af72-00df1b1013d9" />
+
 
 ## Output :
 
+<img width="763" height="512" alt="image" src="https://github.com/user-attachments/assets/e3f7d3ca-1c20-47b2-9a99-4d25f0442c0b" />
+
 ## Result :
 
+The average number of material in the system and in the conveyor and waiting time are successfully found.
